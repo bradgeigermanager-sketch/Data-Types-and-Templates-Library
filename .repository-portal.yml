@@ -1,0 +1,18 @@
+version: 1
+repository: "bradgeigermanager-sketch/Data-Types-and-Templates-Library"
+title: "Data Types and Templates Library"
+description: "A reader-oriented view of reusable data types, form structures and template definitions."
+welcome: "Begin with the current interface and review the data model and persistence behavior before treating any entry as durable."
+start_here:
+  - "README.md"
+  - "index.html"
+sections:
+  - title: "Interface and template exploration"
+    include:
+      - "index.html"
+exclude:
+  - "**/.env*"
+  - "**/*secret*"
+  - "**/*credential*"
+  - "private/**"
+  - "**/private/**"
